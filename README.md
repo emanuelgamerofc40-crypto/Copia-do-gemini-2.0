@@ -1,0 +1,1 @@
+# Copia-do-gemini-2.0
